@@ -121,7 +121,6 @@ MERN platforms (TechClean, PixelPulse), MongoDB and PostgreSQL index tuning (abo
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Raza2468&show_icons=true&hide_border=true&count_private=true" height="165" alt="GitHub stats" />
   <img src="https://streak-stats.demolab.com?user=Raza2468&hide_border=true" height="165" alt="GitHub streak" />
 </p>
 
